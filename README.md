@@ -1,5 +1,7 @@
 # ITNotes
 
+## [Link to web-version](https://iamboneidle.github.io/ITNotes/)
+
 ### Конспекты по DevOps тематике и около в формате Obsidian.
 В данном репозитории собираются мои заметки, конспекты, а также вопросы к собеседованиям в формате Obsidian. В основном, содержание репозитория больше всего касается именно DevOps тематики, однако ввиду широты данного понятия, почти каждый сможет найти в нем что-то полезное для себя.
 ___
@@ -26,6 +28,5 @@ ___
 ___
 
 ### Contacts
-- Telegram-канал: [@oopshappens](https://t.me/oopshappens);
 - Telegram:       [@iamworkidle](https://t.me/iamworkidle);
 - Mail:           fyodorpanfilov@gmail.com.
