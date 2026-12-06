@@ -1,0 +1,15 @@
+extends: default
+configuration:
+  pageTitle: ITNotes
+  baseUrl: iamboneidle.github.io/ITNotes
+  locale: ru-RU
+  ignorePatterns:
+    - .obsidian
+    - private
+    - templates
+    - quartz.config.yaml
+    - quartz.lock.json
+plugins:
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    order: 50
