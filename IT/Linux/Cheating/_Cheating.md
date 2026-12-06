@@ -6,4 +6,5 @@ ___
 # Содержание
 - [[gitrm]]
 - [[cheatsheet]]
+- [[cutebanner]]
 ___
