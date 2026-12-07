@@ -12,4 +12,5 @@ ___
 - [[IstioReleaseStrategies|Глава 6. Стратегии релиза: dark launch, canary и mirroring]]
 - [[IstioLoadBalancing|Глава 7. Балансировка и отказоустойчивость по зонам]]
 - [[IstioResilience|Глава 8. Устойчивость: таймауты, ретраи и circuit breaking]]
+= [[IstioResourceConnections|]Связи м/у ресурсами Istio]
 ___
